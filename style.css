@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(to bottom right, #ffd6e8, #ffeef4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    width: 300px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+h1 {
+    color: #ff4d79;
+}
+
+button {
+    padding: 12px 22px;
+    font-size: 16px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#yesBtn {
+    background: #ff4d79;
+    color: white;
+}
+
+#noBtn {
+    background: #e0e0e0;
+    position: absolute;
+}
+
+#loveMsg {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #ff4d79;
+}
